@@ -37,7 +37,7 @@ function update_script() {
     msg_ok "Stopped Service"
 
     CLEAN_INSTALL=1 fetch_and_deploy_gh_release "aurral" "lklynet/aurral" "tarball"
-    NODE_VERSION="26" NODE_MODULE="pnpm" setup_nodejs
+    NODE_VERSION="26.13" NODE_MODULE="pnpm" setup_nodejs
     ensure_dependencies git
 
     msg_info "Updating Aurral"
